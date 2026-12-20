@@ -50,6 +50,12 @@ UPI-Transaction-Trends-Analysis/
 └── upi_monthly_analysis.csv
 ```
 
+## Learning and Development
+
+This project was completed as an independent learning project. I used AI-assisted, step-by-step guidance while developing the Python code and took the time to understand the purpose of each part, including data cleaning, calculations, statistical analysis and visualisation.
+
+The project helped me develop practical familiarity with Python, Pandas and Matplotlib, and improve my understanding of how financial data can be analysed and interpreted.
+
 ## Run locally
 1. Install Python 3.
 2. Open a terminal in this folder.
